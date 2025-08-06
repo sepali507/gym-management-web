@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Vite build
+dist/
+
+# System
+.DS_Store
+Thumbs.db
+. e n v 
+ 
+ 

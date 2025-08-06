@@ -1,0 +1,13 @@
+# This file ensures the images directory is tracked by git
+# Add your gym images here:
+# - hero-bg.jpg (main hero section background)
+# - gym-equipment.jpg (equipment section)
+# - gym-people.jpg (people working out)
+# - basic-plan.jpg (basic membership visual)
+# - premium-plan.jpg (premium membership visual)
+# - vip-plan.jpg (VIP membership visual)
+# - features-1.jpg (digital check-in feature)
+# - features-2.jpg (24/7 access feature)
+# - features-3.jpg (premium equipment feature)
+# - testimonial-1.jpg (customer testimonial photo)
+# - testimonial-2.jpg (customer testimonial photo)
